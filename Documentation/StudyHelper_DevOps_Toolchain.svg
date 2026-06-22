@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <!-- Background styling -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap');
+      text {
+        font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      }
+      .title {
+        font-weight: 800;
+        fill: #f8fafc;
+        font-size: 32px;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        font-weight: 500;
+        fill: #94a3b8;
+        font-size: 14px;
+        letter-spacing: 0.05em;
+      }
+      .loop-label {
+        font-weight: 800;
+        font-size: 16px;
+        letter-spacing: 0.08em;
+      }
+      .center-text {
+        font-weight: 800;
+        font-size: 34px;
+        fill: #f8fafc;
+        letter-spacing: -0.01em;
+      }
+      .center-text-sub {
+        font-weight: 600;
+        font-size: 12px;
+        fill: #64748b;
+        letter-spacing: 0.2em;
+      }
+      .card-title {
+        font-weight: 700;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+      }
+      .card-text {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 500;
+        font-size: 11px;
+        fill: #cbd5e1;
+      }
+      .connector-line {
+        stroke-dasharray: 4 4;
+        stroke-width: 1.5;
+        opacity: 0.5;
+        fill: none;
+      }
+    </style>
+
+    <!-- Linear Gradients for Loop Segments -->
+    <linearGradient id="grad-0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#eab308" />
+    </linearGradient>
+    <linearGradient id="grad-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#64748b" />
+    </linearGradient>
+    <linearGradient id="grad-3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="grad-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <linearGradient id="grad-5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <linearGradient id="grad-6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="grad-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#020617" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#090d16" />
+  
+  <!-- Subtle Grid Pattern -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.1">
+    <path d="M 0,100 L 1200,100 M 0,200 L 1200,200 M 0,300 L 1200,300 M 0,400 L 1200,400 M 0,500 L 1200,500 M 0,600 L 1200,600 M 0,700 L 1200,700" />
+    <path d="M 100,0 L 100,800 M 200,0 L 200,800 M 300,0 L 300,800 M 400,0 L 400,800 M 500,0 L 500,800 M 600,0 L 600,800 M 700,0 L 700,800 M 800,0 L 800,800 M 900,0 L 900,800 M 1000,0 L 1000,800 M 1100,0 L 1100,800" />
+  </g>
+
+  <!-- Header -->
+  <g transform="translate(600, 40)" text-anchor="middle">
+    <text class="title">STUDYHELPER DEVOPS TOOLCHAIN</text>
+    <text class="subtitle" y="25">SEMESTER PROJECT DEVOPS &amp; MLOPS LOOP</text>
+  </g>
+
+  <!-- Center DEV / OPS Text in Loops -->
+  <!-- Left Loop DEV -->
+  <g transform="translate(435, 400)" text-anchor="middle">
+    <circle r="60" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+    <text class="center-text" y="5">DEV</text>
+    <text class="center-text-sub" y="22">DEVELOPMENT</text>
+  </g>
+  <!-- Right Loop OPS -->
+  <g transform="translate(765, 400)" text-anchor="middle">
+    <circle r="60" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+    <text class="center-text" y="5">OPS</text>
+    <text class="center-text-sub" y="22">OPERATIONS</text>
+  </g>
+
+  <!-- Connection Lines (Under the loop) -->
+  <g>
+    <path class="connector-line" d="M 690.0,700.0 L 690.0,470.0" stroke="#14b8a6" />
+    <path class="connector-line" d="M 515.0,140.0 L 420.0,250.0" stroke="#3b82f6" />
+    <path class="connector-line" d="M 135.0,275.0 L 300.0,350.0" stroke="#eab308" />
+    <path class="connector-line" d="M 135.0,480.0 L 300.0,450.0" stroke="#eab308" />
+    <path class="connector-line" d="M 400.0,700.0 L 420.0,550.0" stroke="#64748b" />
+    <path class="connector-line" d="M 690.0,125.0 L 560.0,350.0" stroke="#a855f7" />
+    <path class="connector-line" d="M 880.0,140.0 L 780.0,250.0" stroke="#f97316" />
+    <path class="connector-line" d="M 1065.0,275.0 L 900.0,350.0" stroke="#f43f5e" />
+    <path class="connector-line" d="M 1065.0,480.0 L 900.0,450.0" stroke="#f43f5e" />
+    <path class="connector-line" d="M 1000.0,700.0 L 780.0,550.0" stroke="#06b6d4" />
+  </g>
+
+  <!-- The Infinity Loop Ribbon (thick colored paths) -->
+  <g>
+    <path d="M 605.6,408.0 L 602.6,403.7 L 599.5,399.3 L 596.5,395.0 L 593.5,390.7 L 590.4,386.4 L 587.4,382.1 L 584.3,377.8 L 581.3,373.5 L 578.2,369.2 L 575.1,364.9 L 571.9,360.7 L 568.8,356.4 L 565.6,352.2 L 562.3,348.1 L 559.1,343.9 L 555.8,339.8 L 552.5,335.7 L 549.1,331.7 L 545.7,327.7 L 542.2,323.7 L 538.7,319.8 L 535.1,315.9 L 531.5,312.2 L 527.8,308.4 L 524.0,304.8 L 520.2,301.2 L 516.3,297.7 L 512.4,294.3 L 508.3,291.0 L 504.2,287.8 L 500.1,284.7 L 495.8,281.7 L 491.5,278.9 L 487.1,276.2 L 482.6,273.6 L 478.1,271.2 L 473.4,269.0 L 468.7,267.0 L 463.9,265.1 L 459.1,263.5" fill="none" stroke="#3b82f6" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 605.6,408.0 L 602.6,403.7 L 599.5,399.3 L 596.5,395.0 L 593.5,390.7 L 590.4,386.4 L 587.4,382.1 L 584.3,377.8 L 581.3,373.5 L 578.2,369.2 L 575.1,364.9 L 571.9,360.7 L 568.8,356.4 L 565.6,352.2 L 562.3,348.1 L 559.1,343.9 L 555.8,339.8 L 552.5,335.7 L 549.1,331.7 L 545.7,327.7 L 542.2,323.7 L 538.7,319.8 L 535.1,315.9 L 531.5,312.2 L 527.8,308.4 L 524.0,304.8 L 520.2,301.2 L 516.3,297.7 L 512.4,294.3 L 508.3,291.0 L 504.2,287.8 L 500.1,284.7 L 495.8,281.7 L 491.5,278.9 L 487.1,276.2 L 482.6,273.6 L 478.1,271.2 L 473.4,269.0 L 468.7,267.0 L 463.9,265.1 L 459.1,263.5" fill="none" stroke="url(#grad-0)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 476.7,270.5 L 472.0,268.4 L 467.3,266.4 L 462.5,264.6 L 457.6,263.0 L 452.6,261.6 L 447.6,260.5 L 442.5,259.6 L 437.4,259.0 L 432.2,258.7 L 427.0,258.6 L 421.7,258.8 L 416.4,259.4 L 411.1,260.3 L 405.7,261.5 L 400.4,263.1 L 395.1,265.0 L 389.8,267.4 L 384.6,270.1 L 379.4,273.2 L 374.4,276.6 L 369.4,280.5 L 364.5,284.8 L 359.8,289.5 L 355.3,294.6 L 350.9,300.1 L 346.7,306.0 L 342.8,312.2 L 339.1,318.8 L 335.7,325.7 L 332.6,333.0 L 329.8,340.5 L 327.3,348.3 L 325.1,356.3 L 323.4,364.6 L 321.9,372.9 L 320.9,381.5 L 320.3,390.0 L 320.0,398.7 L 320.1,407.3 L 320.7,416.0" fill="none" stroke="#eab308" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 476.7,270.5 L 472.0,268.4 L 467.3,266.4 L 462.5,264.6 L 457.6,263.0 L 452.6,261.6 L 447.6,260.5 L 442.5,259.6 L 437.4,259.0 L 432.2,258.7 L 427.0,258.6 L 421.7,258.8 L 416.4,259.4 L 411.1,260.3 L 405.7,261.5 L 400.4,263.1 L 395.1,265.0 L 389.8,267.4 L 384.6,270.1 L 379.4,273.2 L 374.4,276.6 L 369.4,280.5 L 364.5,284.8 L 359.8,289.5 L 355.3,294.6 L 350.9,300.1 L 346.7,306.0 L 342.8,312.2 L 339.1,318.8 L 335.7,325.7 L 332.6,333.0 L 329.8,340.5 L 327.3,348.3 L 325.1,356.3 L 323.4,364.6 L 321.9,372.9 L 320.9,381.5 L 320.3,390.0 L 320.0,398.7 L 320.1,407.3 L 320.7,416.0" fill="none" stroke="url(#grad-1)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 320.7,384.0 L 320.1,392.7 L 320.0,401.3 L 320.3,410.0 L 320.9,418.5 L 321.9,427.1 L 323.4,435.4 L 325.1,443.7 L 327.3,451.7 L 329.8,459.5 L 332.6,467.0 L 335.7,474.3 L 339.1,481.2 L 342.8,487.8 L 346.7,494.0 L 350.9,499.9 L 355.3,505.4 L 359.8,510.5 L 364.5,515.2 L 369.4,519.5 L 374.4,523.4 L 379.4,526.8 L 384.6,529.9 L 389.8,532.6 L 395.1,535.0 L 400.4,536.9 L 405.7,538.5 L 411.1,539.7 L 416.4,540.6 L 421.7,541.2 L 427.0,541.4 L 432.2,541.3 L 437.4,541.0 L 442.5,540.4 L 447.6,539.5 L 452.6,538.4 L 457.6,537.0 L 462.5,535.4 L 467.3,533.6 L 472.0,531.6 L 476.7,529.5" fill="none" stroke="#64748b" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 320.7,384.0 L 320.1,392.7 L 320.0,401.3 L 320.3,410.0 L 320.9,418.5 L 321.9,427.1 L 323.4,435.4 L 325.1,443.7 L 327.3,451.7 L 329.8,459.5 L 332.6,467.0 L 335.7,474.3 L 339.1,481.2 L 342.8,487.8 L 346.7,494.0 L 350.9,499.9 L 355.3,505.4 L 359.8,510.5 L 364.5,515.2 L 369.4,519.5 L 374.4,523.4 L 379.4,526.8 L 384.6,529.9 L 389.8,532.6 L 395.1,535.0 L 400.4,536.9 L 405.7,538.5 L 411.1,539.7 L 416.4,540.6 L 421.7,541.2 L 427.0,541.4 L 432.2,541.3 L 437.4,541.0 L 442.5,540.4 L 447.6,539.5 L 452.6,538.4 L 457.6,537.0 L 462.5,535.4 L 467.3,533.6 L 472.0,531.6 L 476.7,529.5" fill="none" stroke="url(#grad-2)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 459.1,536.5 L 463.9,534.9 L 468.7,533.0 L 473.4,531.0 L 478.1,528.8 L 482.6,526.4 L 487.1,523.8 L 491.5,521.1 L 495.8,518.3 L 500.1,515.3 L 504.2,512.2 L 508.3,509.0 L 512.4,505.7 L 516.3,502.3 L 520.2,498.8 L 524.0,495.2 L 527.8,491.6 L 531.5,487.8 L 535.1,484.1 L 538.7,480.2 L 542.2,476.3 L 545.7,472.3 L 549.1,468.3 L 552.5,464.3 L 555.8,460.2 L 559.1,456.1 L 562.3,451.9 L 565.6,447.8 L 568.8,443.6 L 571.9,439.3 L 575.1,435.1 L 578.2,430.8 L 581.3,426.5 L 584.3,422.2 L 587.4,417.9 L 590.4,413.6 L 593.5,409.3 L 596.5,405.0 L 599.5,400.7 L 602.6,396.3 L 605.6,392.0" fill="none" stroke="#a855f7" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 459.1,536.5 L 463.9,534.9 L 468.7,533.0 L 473.4,531.0 L 478.1,528.8 L 482.6,526.4 L 487.1,523.8 L 491.5,521.1 L 495.8,518.3 L 500.1,515.3 L 504.2,512.2 L 508.3,509.0 L 512.4,505.7 L 516.3,502.3 L 520.2,498.8 L 524.0,495.2 L 527.8,491.6 L 531.5,487.8 L 535.1,484.1 L 538.7,480.2 L 542.2,476.3 L 545.7,472.3 L 549.1,468.3 L 552.5,464.3 L 555.8,460.2 L 559.1,456.1 L 562.3,451.9 L 565.6,447.8 L 568.8,443.6 L 571.9,439.3 L 575.1,435.1 L 578.2,430.8 L 581.3,426.5 L 584.3,422.2 L 587.4,417.9 L 590.4,413.6 L 593.5,409.3 L 596.5,405.0 L 599.5,400.7 L 602.6,396.3 L 605.6,392.0" fill="none" stroke="url(#grad-3)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 594.4,408.0 L 597.4,403.7 L 600.5,399.3 L 603.5,395.0 L 606.5,390.7 L 609.6,386.4 L 612.6,382.1 L 615.7,377.8 L 618.7,373.5 L 621.8,369.2 L 624.9,364.9 L 628.1,360.7 L 631.2,356.4 L 634.4,352.2 L 637.7,348.1 L 640.9,343.9 L 644.2,339.8 L 647.5,335.7 L 650.9,331.7 L 654.3,327.7 L 657.8,323.7 L 661.3,319.8 L 664.9,315.9 L 668.5,312.2 L 672.2,308.4 L 676.0,304.8 L 679.8,301.2 L 683.7,297.7 L 687.6,294.3 L 691.7,291.0 L 695.8,287.8 L 699.9,284.7 L 704.2,281.7 L 708.5,278.9 L 712.9,276.2 L 717.4,273.6 L 721.9,271.2 L 726.6,269.0 L 731.3,267.0 L 736.1,265.1 L 740.9,263.5" fill="none" stroke="#f97316" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 594.4,408.0 L 597.4,403.7 L 600.5,399.3 L 603.5,395.0 L 606.5,390.7 L 609.6,386.4 L 612.6,382.1 L 615.7,377.8 L 618.7,373.5 L 621.8,369.2 L 624.9,364.9 L 628.1,360.7 L 631.2,356.4 L 634.4,352.2 L 637.7,348.1 L 640.9,343.9 L 644.2,339.8 L 647.5,335.7 L 650.9,331.7 L 654.3,327.7 L 657.8,323.7 L 661.3,319.8 L 664.9,315.9 L 668.5,312.2 L 672.2,308.4 L 676.0,304.8 L 679.8,301.2 L 683.7,297.7 L 687.6,294.3 L 691.7,291.0 L 695.8,287.8 L 699.9,284.7 L 704.2,281.7 L 708.5,278.9 L 712.9,276.2 L 717.4,273.6 L 721.9,271.2 L 726.6,269.0 L 731.3,267.0 L 736.1,265.1 L 740.9,263.5" fill="none" stroke="url(#grad-4)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 723.3,270.5 L 728.0,268.4 L 732.7,266.4 L 737.5,264.6 L 742.4,263.0 L 747.4,261.6 L 752.4,260.5 L 757.5,259.6 L 762.6,259.0 L 767.8,258.7 L 773.0,258.6 L 778.3,258.8 L 783.6,259.4 L 788.9,260.3 L 794.3,261.5 L 799.6,263.1 L 804.9,265.0 L 810.2,267.4 L 815.4,270.1 L 820.6,273.2 L 825.6,276.6 L 830.6,280.5 L 835.5,284.8 L 840.2,289.5 L 844.7,294.6 L 849.1,300.1 L 853.3,306.0 L 857.2,312.2 L 860.9,318.8 L 864.3,325.7 L 867.4,333.0 L 870.2,340.5 L 872.7,348.3 L 874.9,356.3 L 876.6,364.6 L 878.1,372.9 L 879.1,381.5 L 879.7,390.0 L 880.0,398.7 L 879.9,407.3 L 879.3,416.0" fill="none" stroke="#f43f5e" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 723.3,270.5 L 728.0,268.4 L 732.7,266.4 L 737.5,264.6 L 742.4,263.0 L 747.4,261.6 L 752.4,260.5 L 757.5,259.6 L 762.6,259.0 L 767.8,258.7 L 773.0,258.6 L 778.3,258.8 L 783.6,259.4 L 788.9,260.3 L 794.3,261.5 L 799.6,263.1 L 804.9,265.0 L 810.2,267.4 L 815.4,270.1 L 820.6,273.2 L 825.6,276.6 L 830.6,280.5 L 835.5,284.8 L 840.2,289.5 L 844.7,294.6 L 849.1,300.1 L 853.3,306.0 L 857.2,312.2 L 860.9,318.8 L 864.3,325.7 L 867.4,333.0 L 870.2,340.5 L 872.7,348.3 L 874.9,356.3 L 876.6,364.6 L 878.1,372.9 L 879.1,381.5 L 879.7,390.0 L 880.0,398.7 L 879.9,407.3 L 879.3,416.0" fill="none" stroke="url(#grad-5)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 879.3,384.0 L 879.9,392.7 L 880.0,401.3 L 879.7,410.0 L 879.1,418.5 L 878.1,427.1 L 876.6,435.4 L 874.9,443.7 L 872.7,451.7 L 870.2,459.5 L 867.4,467.0 L 864.3,474.3 L 860.9,481.2 L 857.2,487.8 L 853.3,494.0 L 849.1,499.9 L 844.7,505.4 L 840.2,510.5 L 835.5,515.2 L 830.6,519.5 L 825.6,523.4 L 820.6,526.8 L 815.4,529.9 L 810.2,532.6 L 804.9,535.0 L 799.6,536.9 L 794.3,538.5 L 788.9,539.7 L 783.6,540.6 L 778.3,541.2 L 773.0,541.4 L 767.8,541.3 L 762.6,541.0 L 757.5,540.4 L 752.4,539.5 L 747.4,538.4 L 742.4,537.0 L 737.5,535.4 L 732.7,533.6 L 728.0,531.6 L 723.3,529.5" fill="none" stroke="#06b6d4" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 879.3,384.0 L 879.9,392.7 L 880.0,401.3 L 879.7,410.0 L 879.1,418.5 L 878.1,427.1 L 876.6,435.4 L 874.9,443.7 L 872.7,451.7 L 870.2,459.5 L 867.4,467.0 L 864.3,474.3 L 860.9,481.2 L 857.2,487.8 L 853.3,494.0 L 849.1,499.9 L 844.7,505.4 L 840.2,510.5 L 835.5,515.2 L 830.6,519.5 L 825.6,523.4 L 820.6,526.8 L 815.4,529.9 L 810.2,532.6 L 804.9,535.0 L 799.6,536.9 L 794.3,538.5 L 788.9,539.7 L 783.6,540.6 L 778.3,541.2 L 773.0,541.4 L 767.8,541.3 L 762.6,541.0 L 757.5,540.4 L 752.4,539.5 L 747.4,538.4 L 742.4,537.0 L 737.5,535.4 L 732.7,533.6 L 728.0,531.6 L 723.3,529.5" fill="none" stroke="url(#grad-6)" stroke-width="24" stroke-linecap="round" />
+    <path d="M 740.9,536.5 L 736.1,534.9 L 731.3,533.0 L 726.6,531.0 L 721.9,528.8 L 717.4,526.4 L 712.9,523.8 L 708.5,521.1 L 704.2,518.3 L 699.9,515.3 L 695.8,512.2 L 691.7,509.0 L 687.6,505.7 L 683.7,502.3 L 679.8,498.8 L 676.0,495.2 L 672.2,491.6 L 668.5,487.8 L 664.9,484.1 L 661.3,480.2 L 657.8,476.3 L 654.3,472.3 L 650.9,468.3 L 647.5,464.3 L 644.2,460.2 L 640.9,456.1 L 637.7,451.9 L 634.4,447.8 L 631.2,443.6 L 628.1,439.3 L 624.9,435.1 L 621.8,430.8 L 618.7,426.5 L 615.7,422.2 L 612.6,417.9 L 609.6,413.6 L 606.5,409.3 L 603.5,405.0 L 600.5,400.7 L 597.4,396.3 L 594.4,392.0" fill="none" stroke="#14b8a6" stroke-width="32" opacity="0.15" filter="url(#glow)" stroke-linecap="round" />
+    <path d="M 740.9,536.5 L 736.1,534.9 L 731.3,533.0 L 726.6,531.0 L 721.9,528.8 L 717.4,526.4 L 712.9,523.8 L 708.5,521.1 L 704.2,518.3 L 699.9,515.3 L 695.8,512.2 L 691.7,509.0 L 687.6,505.7 L 683.7,502.3 L 679.8,498.8 L 676.0,495.2 L 672.2,491.6 L 668.5,487.8 L 664.9,484.1 L 661.3,480.2 L 657.8,476.3 L 654.3,472.3 L 650.9,468.3 L 647.5,464.3 L 644.2,460.2 L 640.9,456.1 L 637.7,451.9 L 634.4,447.8 L 631.2,443.6 L 628.1,439.3 L 624.9,435.1 L 621.8,430.8 L 618.7,426.5 L 615.7,422.2 L 612.6,417.9 L 609.6,413.6 L 606.5,409.3 L 603.5,405.0 L 600.5,400.7 L 597.4,396.3 L 594.4,392.0" fill="none" stroke="url(#grad-7)" stroke-width="24" stroke-linecap="round" />
+  </g>
+
+  <!-- Labels on the Loop -->
+  <g>
+    <text class="loop-label" x="420" y="270" fill="#3b82f6" text-anchor="middle" filter="url(#shadow)">CODE</text>
+    <text class="loop-label" x="350" y="400" fill="#eab308" text-anchor="end" filter="url(#shadow)">BUILD</text>
+    <text class="loop-label" x="420" y="530" fill="#64748b" text-anchor="middle" filter="url(#shadow)">TEST</text>
+    <text class="loop-label" x="510" y="450" fill="#a855f7" text-anchor="middle" filter="url(#shadow)">RELEASE</text>
+    <text class="loop-label" x="780" y="270" fill="#f97316" text-anchor="middle" filter="url(#shadow)">DEPLOY</text>
+    <text class="loop-label" x="850" y="400" fill="#f43f5e" text-anchor="start" filter="url(#shadow)">OPERATE</text>
+    <text class="loop-label" x="780" y="530" fill="#06b6d4" text-anchor="middle" filter="url(#shadow)">MONITOR</text>
+    <text class="loop-label" x="690" y="450" fill="#14b8a6" text-anchor="middle" filter="url(#shadow)">PLAN</text>
+  </g>
+
+  <!-- Tool Cards -->
+  <g filter="url(#shadow)">
+    <!-- PLANNING Card -->
+    <rect x="600" y="700" width="180" height="90" rx="8" fill="#111827" fill-opacity="0.85" stroke="#14b8a6" stroke-width="1.5" />
+    <path d="M 601 701 L 779 701 L 779 715 L 601 715 Z" fill="#14b8a6" fill-opacity="0.1" />
+    <text class="card-title" x="610" y="712" fill="#14b8a6">PLANNING</text>
+    <text class="card-text" x="610" y="730">• Jira (Scrum / Backlog)</text>
+    <text class="card-text" x="610" y="747">• Trello (IoT Board)</text>
+    <text class="card-text" x="610" y="764">• Figma (MAL UI Mockups)</text>
+    <!-- CODING Card -->
+    <rect x="420" y="50" width="190" height="90" rx="8" fill="#111827" fill-opacity="0.85" stroke="#3b82f6" stroke-width="1.5" />
+    <path d="M 421 51 L 609 51 L 609 65 L 421 65 Z" fill="#3b82f6" fill-opacity="0.1" />
+    <text class="card-title" x="430" y="62" fill="#3b82f6">CODING</text>
+    <text class="card-text" x="430" y="80">• Git / GitHub (PR Gates)</text>
+    <text class="card-text" x="430" y="97">• VS Code / PlatformIO</text>
+    <text class="card-text" x="430" y="114">• Python, React, C (AVR)</text>
+    <!-- BUILD (SERVICES) Card -->
+    <rect x="40" y="200" width="190" height="75" rx="8" fill="#111827" fill-opacity="0.85" stroke="#eab308" stroke-width="1.5" />
+    <path d="M 41 201 L 229 201 L 229 215 L 41 215 Z" fill="#eab308" fill-opacity="0.1" />
+    <text class="card-title" x="50" y="212" fill="#eab308">BUILD (SERVICES)</text>
+    <text class="card-text" x="50" y="230">• Docker / Dockerfiles</text>
+    <text class="card-text" x="50" y="247">• Vite (React Builder)</text>
+    <text class="card-text" x="50" y="264">• Multi-stage caching</text>
+    <!-- BUILD (FIRMWARE) Card -->
+    <rect x="40" y="480" width="190" height="75" rx="8" fill="#111827" fill-opacity="0.85" stroke="#eab308" stroke-width="1.5" />
+    <path d="M 41 481 L 229 481 L 229 495 L 41 495 Z" fill="#eab308" fill-opacity="0.1" />
+    <text class="card-title" x="50" y="492" fill="#eab308">BUILD (FIRMWARE)</text>
+    <text class="card-text" x="50" y="510">• PlatformIO CLI</text>
+    <text class="card-text" x="50" y="527">• GCC AVR toolchain</text>
+    <text class="card-text" x="50" y="544">• firmware.hex target</text>
+    <!-- TESTING Card -->
+    <rect x="300" y="700" width="200" height="90" rx="8" fill="#111827" fill-opacity="0.85" stroke="#64748b" stroke-width="1.5" />
+    <path d="M 301 701 L 499 701 L 499 715 L 301 715 Z" fill="#64748b" fill-opacity="0.1" />
+    <text class="card-title" x="310" y="712" fill="#64748b">TESTING</text>
+    <text class="card-text" x="310" y="730">• Pytest (FastAPI / MAL)</text>
+    <text class="card-text" x="310" y="747">• Unity & FFF (IoT C)</text>
+    <text class="card-text" x="310" y="764">• Vitest (React UI)</text>
+    <text class="card-text" x="310" y="781">• GitHub Actions CI</text>
+    <!-- RELEASING Card -->
+    <rect x="600" y="50" width="180" height="75" rx="8" fill="#111827" fill-opacity="0.85" stroke="#a855f7" stroke-width="1.5" />
+    <path d="M 601 51 L 779 51 L 779 65 L 601 65 Z" fill="#a855f7" fill-opacity="0.1" />
+    <text class="card-title" x="610" y="62" fill="#a855f7">RELEASING</text>
+    <text class="card-text" x="610" y="80">• GHCR (Docker Images)</text>
+    <text class="card-text" x="610" y="97">• GitHub Artifacts</text>
+    <text class="card-text" x="610" y="114">• Pre-compiled model validation</text>
+    <!-- DEPLOYMENT Card -->
+    <rect x="780" y="50" width="200" height="90" rx="8" fill="#111827" fill-opacity="0.85" stroke="#f97316" stroke-width="1.5" />
+    <path d="M 781 51 L 979 51 L 979 65 L 781 65 Z" fill="#f97316" fill-opacity="0.1" />
+    <text class="card-title" x="790" y="62" fill="#f97316">DEPLOYMENT</text>
+    <text class="card-text" x="790" y="80">• Coolify Webhooks (CD)</text>
+    <text class="card-text" x="790" y="97">• VPS (Docker Swarm/Compose)</text>
+    <text class="card-text" x="790" y="114">• Postgres isolated networks</text>
+    <!-- OPERATIONS (CLOUD) Card -->
+    <rect x="970" y="200" width="190" height="75" rx="8" fill="#111827" fill-opacity="0.85" stroke="#f43f5e" stroke-width="1.5" />
+    <path d="M 971 201 L 1159 201 L 1159 215 L 971 215 Z" fill="#f43f5e" fill-opacity="0.1" />
+    <text class="card-title" x="980" y="212" fill="#f43f5e">OPERATIONS (CLOUD)</text>
+    <text class="card-text" x="980" y="230">• Coolify Cloud Console</text>
+    <text class="card-text" x="980" y="247">• Docker Engine Swarm</text>
+    <text class="card-text" x="980" y="264">• Env / HTTPS / SSL config</text>
+    <!-- OPERATIONS (IOT) Card -->
+    <rect x="970" y="480" width="190" height="75" rx="8" fill="#111827" fill-opacity="0.85" stroke="#f43f5e" stroke-width="1.5" />
+    <path d="M 971 481 L 1159 481 L 1159 495 L 971 495 Z" fill="#f43f5e" fill-opacity="0.1" />
+    <text class="card-title" x="980" y="492" fill="#f43f5e">OPERATIONS (IOT)</text>
+    <text class="card-text" x="980" y="510">• ESP8266 Wi-Fi shield</text>
+    <text class="card-text" x="980" y="527">• Static buffers / Watchdog</text>
+    <text class="card-text" x="980" y="544">• Local session management</text>
+    <!-- MONITORING Card -->
+    <rect x="900" y="700" width="200" height="90" rx="8" fill="#111827" fill-opacity="0.85" stroke="#06b6d4" stroke-width="1.5" />
+    <path d="M 901 701 L 1099 701 L 1099 715 L 901 715 Z" fill="#06b6d4" fill-opacity="0.1" />
+    <text class="card-title" x="910" y="712" fill="#06b6d4">MONITORING</text>
+    <text class="card-text" x="910" y="730">• Coolify Container Logs</text>
+    <text class="card-text" x="910" y="747">• Keepalive Telemetry (5s)</text>
+    <text class="card-text" x="910" y="764">• AVR hardware watchdog</text>
+    <text class="card-text" x="910" y="781">• Physical buzzer alarms</text>
+  </g>
+</svg>

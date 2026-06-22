@@ -61,6 +61,9 @@ package "Mock / Development Data Pipeline" as mock_pipeline {
     file "final_mock_dataset.csv" as proc_final_mock
   }
 
+  ' ==========================================
+  ' BRANCH A: SESSION-BASED PIPELINE
+  ' ==========================================
   package "Session Linearization" as mock_l8 {
     component "linearize_session_windows.py" as scr_linearize <<Script>>
     component "4_session_linearization.ipynb" as nb_session_lin <<Notebook>>
@@ -79,9 +82,26 @@ package "Mock / Development Data Pipeline" as mock_pipeline {
     file "linearized_session_windows.csv" as proc_session_windows
   }
 
-  package "Training & Artifacts" as mock_l12 {
+  package "Session Model Training" as mock_l12 {
     component "train_model.py" as scr_train <<Script>>
-    file "rf_model.pkl" as model_rf
+    file "nn_model.pkl" as model_nn
+  }
+
+  ' ==========================================
+  ' BRANCH B: INSTANT COMFORT PIPELINE
+  ' ==========================================
+  package "Instant Merging & Alignment" as mock_l8_inst {
+    component "4_instant_data_analysis.ipynb" as nb_instant <<Notebook>>
+    file "4_comfort_perception.csv" as raw_comfort
+  }
+
+  package "Model-Ready Instant Dataset" as mock_l9_inst {
+    file "instant_mock_clean.csv" as proc_instant
+  }
+
+  package "Instant Model Training" as mock_l10_inst {
+    component "train_instant_rfc_model.py" as scr_train_instant <<Script>>
+    file "instantrfcmodel.pkl\ninstant_scaler.pkl" as model_instant
   }
   
   ' Flow links for Mock Pipeline
@@ -108,6 +128,7 @@ package "Mock / Development Data Pipeline" as mock_pipeline {
   nb_unified_analysis ..> scr_clean_impute #blue;line.dotted : [TRIGGERS]
   scr_clean_impute --> proc_final_mock
   
+  ' Session branch flow
   proc_final_mock --> scr_linearize
   proc_final_mock ..> nb_session_lin : read-only
   nb_session_lin ..> scr_linearize #blue;line.dotted : [TRIGGERS]
@@ -119,7 +140,14 @@ package "Mock / Development Data Pipeline" as mock_pipeline {
   scr_fill_targets --> proc_session_windows
   
   proc_session_windows --> scr_train
-  scr_train --> model_rf
+  scr_train --> model_nn
+
+  ' Instant branch flow
+  proc_final_mock --> nb_instant
+  raw_comfort --> nb_instant
+  nb_instant --> proc_instant
+  proc_instant --> scr_train_instant
+  scr_train_instant --> model_instant
 }
 
 ' ==========================================================

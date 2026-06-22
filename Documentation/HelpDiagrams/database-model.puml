@@ -1,33 +1,77 @@
 @startuml
-title StudyHelper Database Model
-skinparam shadowing false
-skinparam classAttributeIconSize 0
-skinparam defaultFontName Arial
+title StudyHelper Database Model (GR Diagram)
+
+!include https://raw.githubusercontent.com/fredoslav2004/MinimalThemePUML/refs/heads/main/minimal-theme.puml
 
 class devices {
-  +id : varchar <<PK>>
+  id : varchar <<PK>>
 }
 
 class sessions {
-  +id : bigint <<PK>>
-  +device_id : varchar <<FK>>
-  +started_at : timestamptz
-  +ended_at : timestamptz
-  +last_pulse_at : timestamptz
-  +study_quality : int
+  id : bigint <<PK>>
+  device_id : varchar <<FK>>
+  started_at : timestamptz
+  is_ended : boolean
+  last_pulse_at : timestamptz
 }
 
 class data {
-  +id : bigint <<PK>>
-  +session_id : bigint <<FK>>
-  +temperature : float
-  +humidity : float
-  +co2_level : float
-  +light_level : float
-  +sent_at : timestamptz
+  id : bigint <<PK>>
+  session_id : bigint <<FK>>
+  temperature : float
+  humidity : float
+  co2_level : float
+  light_level : float
+  sent_at : timestamptz
+  predicted_study_quality : int
+}
+
+class users {
+  id : uuid <<PK>>
+  name : varchar
+  last_name : varchar
+  email : varchar <<unique>>
+  password : varchar
+}
+
+class user_profiles {
+  user_id : uuid <<PK, FK>>
+  university : varchar
+  study_program : varchar
+  study_year : varchar
+  study_goal : text
+  preferred_temp : int
+  preferred_co2 : int
+  profile_picture : text
+}
+
+class calendar_events {
+  id : uuid <<PK>>
+  user_id : uuid <<FK>>
+  title : varchar
+  note : text
+  start_time : timestamp
+  end_time : timestamp
+  all_day : boolean
+  created_at : timestamp
+}
+
+class ratings {
+  id : bigint <<PK>>
+  user_id : uuid <<FK>>
+  device_id : varchar <<FK>>
+  session_id : bigint <<FK>>
+  rating : int
+  comment : text
+  created_at : timestamptz
 }
 
 devices "1" -- "0..*" sessions : owns
 sessions "1" -- "0..*" data : contains
-@enduml
+users "1" -- "0..1" user_profiles : has
+users "1" -- "0..*" calendar_events : schedules
+users "1" -- "0..*" ratings : submits
+devices "1" -- "0..*" ratings : receives
+sessions "1" -- "0..*" ratings : receives
 
+@enduml
