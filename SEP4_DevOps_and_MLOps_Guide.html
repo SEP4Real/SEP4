@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SEP4 Project Study Guide: UP, Scrum, DevOps, and MLOps in StudyHelper</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+/* CSS Paged Media Configuration */
+@page {
+  size: A4;
+  margin: 2.2cm 2cm 2.2cm 2cm;
+  @top-left {
+    content: "StudyHelper Semester Project Guide";
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 8pt;
+    font-weight: 500;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 3px;
+    margin-bottom: 10px;
+  }
+  @top-right {
+    content: "UP, Scrum, DevOps & MLOps";
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 8pt;
+    font-weight: 500;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 3px;
+    margin-bottom: 10px;
+  }
+  @bottom-right {
+    content: "Page " counter(page);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 8pt;
+    color: #475569;
+  }
+  @bottom-left {
+    content: "SEP4 Real Group • Spring 2026";
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 8pt;
+    color: #475569;
+  }
+}
+
+@page :first {
+  margin: 0;
+  @top-left { content: normal; border-bottom: none; }
+  @top-right { content: normal; border-bottom: none; }
+  @bottom-left { content: normal; }
+  @bottom-right { content: normal; }
+}
+
+/* Global Styles */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #1e293b;
+  line-height: 1.6;
+  font-size: 10pt;
+}
+
+/* Cover Page Layout - Forest Green Premium Theme */
+.cover-page {
+  page-break-after: always;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 3.5cm 2.5cm;
+  background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.cover-header {
+  border-left: 4px solid #10b981;
+  padding-left: 15px;
+}
+
+.cover-header h3 {
+  font-size: 12pt;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #34d399;
+  margin: 0 0 5px 0;
+  font-weight: 700;
+}
+
+.cover-header p {
+  font-size: 9.5pt;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.cover-title-box {
+  margin-top: 4cm;
+  margin-bottom: auto;
+}
+
+.cover-title-box h1 {
+  font-family: 'Cabinet Grotesk', sans-serif;
+  font-size: 40pt;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 15px 0;
+  background: linear-gradient(to right, #ffffff, #6ee7b7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.cover-title-box h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16pt;
+  font-weight: 300;
+  color: #cbd5e1;
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.cover-footer {
+  border-top: 1px solid #115e59;
+  padding-top: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.cover-footer-left p {
+  margin: 0;
+  font-size: 9.5pt;
+  color: #94a3b8;
+}
+
+.cover-footer-left strong {
+  color: #ffffff;
+}
+
+.cover-footer-right p {
+  margin: 0;
+  font-size: 9.5pt;
+  color: #10b981;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* Document Structure */
+h1 {
+  page-break-before: always;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 18pt;
+  font-weight: 800;
+  color: #064e3b;
+  border-left: 6px solid #10b981;
+  padding-left: 15px;
+  margin-top: 1.2cm;
+  margin-bottom: 0.8cm;
+  page-break-after: avoid;
+}
+
+h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13pt;
+  font-weight: 700;
+  color: #0f766e;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 5px;
+  margin-top: 1cm;
+  margin-bottom: 0.5cm;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11pt;
+  font-weight: 600;
+  color: #0d9488;
+  margin-top: 0.7cm;
+  margin-bottom: 0.3cm;
+  page-break-after: avoid;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0.4cm;
+  text-align: justify;
+}
+
+ul, ol {
+  margin-top: 0;
+  margin-bottom: 0.4cm;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 0.15cm;
+}
+
+strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Callout Boxes */
+.callout {
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin: 18px 0;
+  page-break-inside: avoid;
+}
+
+.callout-tip {
+  background-color: #f0fdf4;
+  border-left: 4px solid #10b981;
+  color: #065f46;
+}
+
+.callout-tip strong {
+  color: #065f46;
+}
+
+.callout-warning {
+  background-color: #fffbeb;
+  border-left: 4px solid #f59e0b;
+  color: #92400e;
+}
+
+.callout-warning strong {
+  color: #92400e;
+}
+
+.callout-concept {
+  background-color: #f8fafc;
+  border-left: 4px solid #64748b;
+  color: #334155;
+}
+
+.callout-concept strong {
+  color: #0f172a;
+}
+
+.callout-ml {
+  background-color: #f0f9ff;
+  border-left: 4px solid #0284c7;
+  color: #0369a1;
+}
+
+.callout-ml strong {
+  color: #0369a1;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  page-break-inside: avoid;
+  font-size: 9pt;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #064e3b;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f0fdf4;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+/* Code Blocks */
+pre {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.5pt;
+  line-height: 1.5;
+  overflow: visible;
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin: 15px 0;
+  border: 1px solid #334155;
+  page-break-inside: avoid;
+}
+
+code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9pt;
+  color: #be185d;
+  background-color: #f1f5f9;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+pre code {
+  color: inherit;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+/* Table of Contents */
+.toc-title {
+  font-family: 'Cabinet Grotesk', sans-serif;
+  font-size: 22pt;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 1.5cm;
+  margin-bottom: 0.8cm;
+}
+
+.toc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toc-item {
+  margin-bottom: 12px;
+}
+
+.toc-item a {
+  text-decoration: none;
+  color: #1e293b;
+  display: block;
+}
+
+.toc-item-title {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.toc-item a::after {
+  content: target-counter(attr(href), page);
+  float: right;
+  font-weight: 600;
+  color: #10b981;
+}
+
+.toc-dots {
+  overflow: hidden;
+}
+
+.toc-dots::after {
+  content: " .........................................................................................................................................................................................................................................................";
+  color: #cbd5e1;
+}
+
+.toc-sublist {
+  list-style: none;
+  padding-left: 20px;
+  margin-top: 5px;
+}
+
+.toc-subitem {
+  margin-bottom: 6px;
+  font-size: 9pt;
+}
+
+.toc-subitem a::after {
+  content: target-counter(attr(href), page);
+  float: right;
+  font-weight: 500;
+  color: #475569;
+}
+
+</style>
+</head>
+<body>
+
+  <!-- COVER PAGE -->
+  <div class="cover-page">
+    <div class="cover-header">
+      <h3>VIA University College</h3>
+      <p>SEP4 Semester Project Comprehensive Study Guide</p>
+    </div>
+    
+    <div class="cover-title-box">
+      <h1>STUDYHELPER</h1>
+      <h2>UP, Scrum, DevOps, & MLOps Implementation</h2>
+    </div>
+    
+    <div class="cover-footer">
+      <div class="cover-footer-left">
+        <p>Project: <strong>StudyHelper Environmental Monitoring</strong></p>
+        <p>MAL Subteam: <strong>P. Junosz, E. Fekete, A. Savin, M. Statie</strong></p>
+      </div>
+      <div class="cover-footer-right">
+        <p>EXAM PREPARATION GUIDE</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div style="page-break-after: always; padding: 1cm 0;">
+    <h1 class="toc-title" style="page-break-before: avoid; border-left: none; padding-left: 0;">Table of Contents</h1>
+    <ul class="toc-list">
+      <li class="toc-item">
+        <a href="#m-sys-overview">
+          <span class="toc-item-title">1. System Architecture & Project Scope</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-components">Core Subsystems & Integration <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-dataflow">End-to-End Data Telemetry & State Transitions <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-scope">Scope, Delimitations, & Ethics <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-process-up">
+          <span class="toc-item-title">2. Unified Process (UP) Methodology</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-up-phases">UP Phases: Inception, Elaboration, Construction, Transition <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-up-disciplines">Core Disciplines & Risk-Driven Development <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-process-scrum">
+          <span class="toc-item-title">3. Scrum Agile Framework</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-scrum-roles">Roles: Product Owner, Scrum Master, & Developers <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-scrum-events">Scrum Events: Sprints, Planning, Standups, Reviews, & Retrospectives <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-scrum-friction">Tracking, Burndowns, & Tool Fragmentation Friction <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-iot-core">
+          <span class="toc-item-title">4. IoT Edge Sensing & Core Backend Design</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-iot-firmware">IoT Firmware: cooperative Superloop & Layered Drivers <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-network-http">Network HTTP Layer & Static Memory Buffers <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-core-security">FastAPI Core API, PostgreSQL, & JWT Cookie Security <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-mal-mlops">
+          <span class="toc-item-title">5. Machine Learning (MAL) Subteam Deep-Dive</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-mal-data">Data Engineering: K-Means Clustering & MICE Imputation <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-mal-models">Model Evaluation: Instant vs. Session-Based Classifiers <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-mal-paradox">The Comfort Subjectivity Paradox & selected MLP Architecture <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-mal-serving">Pydantic Endpoint Validators & serving API testing <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-mal-mlops-flow">MLOps GitHub Actions Pipeline & Model Serialization Policy <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-devops-ci-cd">
+          <span class="toc-item-title">6. DevOps CI/CD & Cloud Deployment</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-git-strategy">Trunk-Based Development & Branch Protection Gates <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-ci-pipelines">CI Automation: GCC Unity/FFF (IoT), Pytest (API), Vitest (React) <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-cd-coolify">Docker Compose Orchestration & Coolify Webhook Delivery <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+      <li class="toc-item">
+        <a href="#m-critical-defense">
+          <span class="toc-item-title">7. Critical Evaluation: "Attack on the Project" (Mock Oral Defense)</span>
+          <span class="toc-dots"></span>
+        </a>
+        <ul class="toc-sublist">
+          <li class="toc-subitem"><a href="#sub-attack-iot">Embedded & IoT Decisions <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-attack-ml">ML Preprocessing & Modeling <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-attack-devops">DevOps, MLOps, & CI/CD <span class="toc-dots"></span></a></li>
+          <li class="toc-subitem"><a href="#sub-attack-agile">Agile & Process Organization <span class="toc-dots"></span></a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h1 id="m-sys-overview">1. System Architecture & Project Scope</h1>
+  
+  <h2 id="sub-components">Core Subsystems & Integration</h2>
+  <p>The <strong>StudyHelper</strong> semester project is an environment-monitoring and study-session optimization assistant. The system is designed to assess if indoor study conditions (temperature, humidity, CO₂, and light) are suitable for learning. The system consists of four main runtime subsystems:</p>
+  
+  <div class="callout callout-concept">
+    <strong>System Subcomponents:</strong>
+    <ul>
+      <li><strong>IoT Device:</strong> Embedded system built on the ATmega2560 microcontroller. It features physical sensors (DHT11 for temperature/humidity, photoresistor for light, and an simulated or actual CO₂ sensor MH-Z19B) and a Wi-Fi shield (ESP8266) to transmit telemetry.</li>
+      <li><strong>Core API (Cloud Backend):</strong> An asynchronous web service implemented in Python using FastAPI, backed by a PostgreSQL database. It acts as the central coordinator, validating database sessions, persisting sensor logs, and communicating with the machine learning service.</li>
+      <li><strong>Frontend Application:</strong> A responsive web app built using React, TypeScript, and Vite. Exposes comfort dashboards, calendar logging, active session tracking, language translation context (Danish/English), and theme context (Light/Dark mode) to users.</li>
+      <li><strong>Machine Learning API (MAL):</strong> A specialized service built in Python using FastAPI. It hosts trained machine learning models, scaling matrices, and data pipelines to predict a subjective study-space quality rating (1–5 scale) based on telemetry.</li>
+    </ul>
+  </div>
+
+  <h2 id="sub-dataflow">End-to-End Data Telemetry & State Transitions</h2>
+  <p>The system integrates telemetry, database synchronization, and predictive modeling in a continuous flow:</p>
+  <ul>
+    <li><strong>Session Initiation:</strong> Pressing a physical button (Button 1) on the IoT device triggers a <code>POST /session</code> request to the Core API containing the device ID. The Core API initiates a new database record and returns a session ID, which the device stores locally.</li>
+    <li><strong>Telemetry Loop:</strong> The IoT device executes a dual-timer loop. A keepalive pulse is sent via <code>PATCH /session/{id}/pulse</code> every 5 seconds to maintain session validity. Telemetry payloads containing temperature, humidity, light, and CO₂ are sent via <code>POST /data</code> every 30 seconds.</li>
+    <li><strong>Prediction Loop:</strong> The React Frontend queries the active session. The Core API gathers the latest sensor readings, formats them into a schema-validated vector, and sends a request to the MAL API (<code>POST /predict</code> or <code>POST /instant-predict</code>). The MAL API scales the inputs, runs inference, and returns the comfort rating (1–5), which is displayed on the UI.</li>
+  </ul>
+
+  <h2 id="sub-scope">Scope, Delimitations, & Ethics</h2>
+  <p>To deliver a working prototype within the semester timeline, the scope was restricted by several key delimitations:</p>
+  <ul>
+    <li><strong>Excluded Parameters:</strong> Sound level measurement was excluded due to sensor malfunction and inaccuracies during testing (the microphone reacted to sudden close sounds but failed to measure ambient room noise). Volatile organic compounds (VOCs) and active HVAC actuator controls were also excluded.</li>
+    <li><strong>Data Minimization and Privacy:</strong> The IoT device transmits only necessary environmental values — no audio recordings, video, or location coordinates. Personal user data is protected in the database, which is isolated within the private virtual Docker network (no PostgreSQL ports are published to the public internet). Database access is restricted to the backend containers.</li>
+    <li><strong>GDPR Recommendations:</strong> For future real-world deployment, the team recommends establishing clear data retention and deletion policies, conducting data protection assessments, and allowing users to opt out of data collection while retaining basic features.</li>
+  </ul>
+
+  <!-- SECTION 2 -->
+  <h1 id="m-process-up">2. Unified Process (UP) Methodology</h1>
+  
+  <h2 id="sub-up-phases">UP Phases: Inception, Elaboration, Construction, Transition</h2>
+  <p>The development lifecycle of StudyHelper was organized using the <strong>Unified Process (UP)</strong>, mapping project milestones with specific risk management and architectural stages:</p>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>UP Phase</th>
+        <th>Focus Area</th>
+        <th>Sprints / Timeline</th>
+        <th>Key Artifacts & Milestone Outcomes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Inception</strong></td>
+        <td>Scope, Feasibility & Vision</td>
+        <td>Sprints 1–2 (Weeks 1–4)</td>
+        <td>Problem statement, ethical review, use case diagrams, initial user stories, project description.</td>
+      </tr>
+      <tr>
+        <td><strong>Elaboration</strong></td>
+        <td>Architectural Baseline & Risk Mitigation</td>
+        <td>Sprints 2–3 (Weeks 5–6)</td>
+        <td>Domain model, database schema, design class diagrams (DCDs), Docker Compose setups, API contracts.</td>
+      </tr>
+      <tr>
+        <td><strong>Construction</strong></td>
+        <td>Implementation & Parallel Testing</td>
+        <td>Sprints 4–6 (Weeks 7–12)</td>
+        <td>Firmware drivers, React dashboard, Core API endpoints, ML pipeline code, CI workflows, Unit tests.</td>
+      </tr>
+      <tr>
+        <td><strong>Transition</strong></td>
+        <td>Deployment, Optimization & Documentation</td>
+        <td>Sprint 7 (Weeks 13–15)</td>
+        <td>VPS Coolify hosting, system verification under load, process and project reports, final handin.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ul>
+    <li><strong>Inception Phase:</strong> The group formulated the problem domain (improving university study environments) and problem statement. They established basic Functional (FR) and Non-Functional (NFR) requirements, mapped use cases, and evaluated ethical concerns (user privacy, consent, and environmental costs of telemetry devices).</li>
+    <li><strong>Elaboration Phase:</strong> The system architecture was designed, the database schema drafted, and the domain model defined. Base container environments (Dockerfiles, Docker Compose) were configured, and team boundaries (subteams) were set. Early supervisor meetings helped validate the architectural decisions. High technical risks (e.g. lack of embedded C experience) were addressed by setting up the toolchain and testing early.</li>
+    <li><strong>Construction Phase:</strong> The bulk of the system implementation took place. Scrum sprints were executed to implement React UI pages, C firmware drivers, and ML preprocessing pipelines. Automated CI pipelines were added to verify commits.</li>
+    <li><strong>Transition Phase:</strong> The system was deployed onto virtual private servers using Coolify. End-to-end verification was conducted, performance evaluated under load, documentation completed, and process reports generated.</li>
+  </ul>
+
+  <h2 id="sub-up-disciplines">Core Disciplines & Risk-Driven Development</h2>
+  <p>UP projects are run through continuous iterations across several engineering disciplines. Rather than executing stages linearly (Waterfall), disciplines like <strong>Requirements</strong>, <strong>Analysis & Design</strong>, <strong>Implementation</strong>, and <strong>Test</strong> run concurrently. For example, testing strategies were formulated during the Elaboration phase (defining API contracts and writing mocks), and unit testing ran in parallel with code construction.
+  <br>The development was highly <strong>risk-driven</strong>. The team identified the lack of experience with the AVR/Arduino C environment as a primary risk. During Elaboration, they prioritized setting up PlatformIO, establishing GCC test compilation on the host runner, and mocking hardware dependencies. Another major risk was ML data scarcity, mitigated during Construction by merging the public KETI and HomeCoach datasets and designing advanced imputation pipelines.
+  </p>
+
+  <!-- SECTION 3 -->
+  <h1 id="m-process-scrum">3. Scrum Agile Framework</h1>
+  
+  <h2 id="sub-scrum-roles">Roles: Product Owner, Scrum Master, & Developers</h2>
+  <p>To implement the UP phases incrementally, the team ran 2-week **Scrum sprints** (later adapted to 1-week sprints) supported by **Jira** for task tracking:</p>
+  <ul>
+    <li><strong>Product Owner (PO) - Eduard Fekete:</strong> Owned the product vision and backlog. Responsible for defining user stories, acceptance criteria, and mapping system sequence diagrams. Served as the central liaison for cross-team alignment, keeping the system contracts consistent.</li>
+    <li><strong>Scrum Masters (SM) - Piotr Junosz (MAL) and Jakub Maciej Baczek (DevOps/Backend):</strong> Responsible for facilitating Scrum events, removing technical or organizational impediments, protecting developer focus, managing dependencies between teams, and maintaining Jira boards.</li>
+    <li><strong>Developers (Cross-Functional Subteams):</strong> Self-organized groups divided into:
+      <ul>
+        <li><em>IoT Subteam:</em> Focused on ATmega2560 firmware, sensor integration, and C-based network drivers.</li>
+        <li><em>Backend/DevOps Subteam:</em> Developed database tables, Core FastAPI routes, and CI/CD pipelines.</li>
+        <li><em>Frontend Subteam:</em> Created React interfaces, localization contexts, and dashboard charts.</li>
+        <li><em>MAL Subteam:</em> Managed dataset cleanup, clustering, model training, and ML serving endpoints.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="sub-scrum-events">Scrum Events: Sprints, Planning, Standups, Reviews, & Retrospectives</h2>
+  <p>The team maintained a disciplined routine of Scrum ceremonies to enable continuous inspection and adaptation:</p>
+  <ul>
+    <li><strong>Sprint Planning:</strong> Held at the start of each sprint. The team defined the Sprint Goal (e.g., "Establish stable Core API authentication and register device") and selected items from the Product Backlog to the Sprint Backlog.</li>
+    <li><strong>Daily Scrum (Standups):</strong> Originally held twice a week, but transitioned to daily morning standups when the team switched to 1-week sprints in the later stages. These quick meetings kept everyone aligned, highlighted blockers, and accelerated backend/frontend integration.</li>
+    <li><strong>Sprint Review:</strong> Conducted at the end of each sprint to present the Sprint Increment. Feedback from supervisors and teachers was collected to adjust the backlog.</li>
+    <li><strong>Sprint Retrospective:</strong> Reflecting on the process. Key retrospective adaptations included:
+      <ul>
+        <li>Shortening the sprint length from 2 weeks to 1 week to enforce faster integration cycles.</li>
+        <li>Reducing the pull request merge approval threshold from 4 developers to 2 to eliminate bottlenecking.</li>
+        <li>Replacing physical board trackers with centralized API interfacing docs.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="sub-scrum-friction">Tracking, Burndowns, & Tool Fragmentation Friction</h2>
+  <p>While Scrum advocates self-organization, the team encountered significant friction due to tool fragmentation:
+  <br><strong>The Transparency Mess:</strong> The different subteams chose their own ways of tracking tasks — Frontend used Jira, IoT used Trello, and MAL worked in Figma. This created a complete lack of transparency, leading to coordination issues and confusion about progress.
+  <br><strong>Resolution:</strong> The Product Owner and Scrum Masters resolved this by establishing regular alignment meetings, creating a single centralized API interfacing contract document, and tracking system-level milestones. Custom burndown charts were also used in Jira to monitor task completion rates and prevent technical debt from carrying over.
+  </p>
+  
+  <div class="callout callout-warning">
+    <strong>Team Attrition Management:</strong>
+    During a critical stage of the project, one developer left the team. This required the Scrum Masters to quickly redistribute responsibilities and adjust sprint velocities. The remaining team members took on additional integration and presentation tasks to avoid missing milestones.
+  </div>
+
+  <!-- SECTION 4 -->
+  <h1 id="m-iot-core">4. IoT Edge Sensing & Core Backend Design</h1>
+  
+  <h2 id="sub-iot-firmware">IoT Firmware: Cooperative Superloop & Layered Drivers</h2>
+  <p>The IoT firmware is written in C and runs on the ATmega2560 microcontroller. It does not use a real-time operating system (RTOS); instead, it utilizes a <strong>cooperative superloop</strong> architecture coordinated by non-blocking software timers. This prevents resource conflicts and simplifies debugging.</p>
+  <p>Drivers are structured hierarchically to isolate application logic from direct register manipulations:</p>
+  <ul>
+    <li><strong>DHT11 Driver:</strong> Polls temperature and humidity via a single-wire digital GPIO interface using a blocking call, but returns status codes so failed reads can be skipped without stalling the system.</li>
+    <li><strong>MH-Z19B CO₂ Driver:</strong> Communicates via UART3 at 9600 baud. Because CO₂ sensor reads have an internal measurement latency, the driver uses a request-then-read pattern scheduled on alternating cycles. If a fresh reading is not yet available, the system uses the last cached value to avoid blocking the loop.</li>
+    <li><strong>KY-018 Light Driver:</strong> Reads ambient light levels from ADC channel PK7, inverting the 10-bit analog-to-digital value so that higher numbers represent brighter study spaces.</li>
+    <li><strong>Status Display & Buzzer:</strong> The 4-digit display is driven by the <code>display_status</code> module, wrapping the shift registers behind named patterns (<code>boot</code>, <code>idle</code>, <code>session</code>, <code>instant</code>). The buzzer acts as an active alert, sounding a short warning tone if the backend returns a predicted suitability rating below 4.</li>
+  </ul>
+
+  <h2 id="sub-network-http">Network HTTP Layer & Static Memory Buffers</h2>
+  <p>The IoT device communicates with the Core API over Wi-Fi using an ESP8266 module controlled via serial AT commands. To avoid heap fragmentation and potential out-of-memory crashes on the ATmega2560, all communication buffers are statically allocated.
+  <br>The network flow is managed across two layers: <code>wifi_http.c</code> manages DNS resolution and TCP socket lifetimes, while <code>server_api.c</code> manages JSON request assembly and response parsing. The server IP is resolved once at boot time and cached. The HTTP request is assembled using <code>snprintf</code> inside a fixed 384-byte buffer:
+  </p>
+
+  <pre><code>// Example of static HTTP request construction in firmware
+snprintf(req, sizeof(req),
+         "POST /data HTTP/1.0\r\n"
+         "Host: %s:%d\r\n"
+         "Content-Type: application/json\r\n"
+         "Content-Length: %u\r\n"
+         "Connection: close\r\n"
+         "\r\n%s",
+         SERVER_HOST, SERVER_PORT,
+         (uint16_t)strlen(body), body);</code></pre>
+
+  <p>To guarantee system reliability, the device runs a hardware watchdog timer. If the network socket times out or the server fails to respond within 3000 ms, the loop executes a clean disconnect rather than deadlocking. If the connection fails repeatedly during session startup, the device restarts. During active sessions, if a keepalive pulse response returns <code>"alive": false</code>, the device automatically initiates a new session transparently.</p>
+
+  <h2 id="sub-core-security">FastAPI Core API, PostgreSQL, & JWT Cookie Security</h2>
+  <p>The Core API is built in Python using FastAPI, leveraging its asynchronous endpoints to handle concurrent telemetry uploads. The database is PostgreSQL 16.
+  <br><strong>Security Controls:</strong>
+  </p>
+  <ul>
+    <li><strong>JWT Authentication:</strong> User authentication is managed using JSON Web Tokens (JWT). Upon successful login, the Core API signs a token and sets it in an <code>HttpOnly</code>, <code>Secure</code> cookie named <code>access_token</code>. This prevents cross-site scripting (XSS) attacks from accessing the token.</li>
+    <li><strong>Password Hashing:</strong> User passwords are encrypted before storage using the bcrypt hashing algorithm.</li>
+    <li><strong>Brute-Force Protection:</strong> The login endpoint is protected by a rate limiter that temporarily locks a user account for 15 minutes after 5 consecutive failed login attempts.</li>
+    <li><strong>IoT Privacy:</strong> Plain HTTP is used for IoT telemetry due to microcontroller memory constraints. To minimize exposure, the physical hardware ID is transmitted only during registration. The API returns a temporary session ID which the device uses for subsequent uploads, preventing the exposure of hardware identifiers.</li>
+  </ul>
+
+  <!-- SECTION 5 -->
+  <h1 id="m-mal-mlops">5. Machine Learning (MAL) Subteam Deep-Dive</h1>
+  
+  <div class="callout callout-tip">
+    <strong>MAL Subteam Members:</strong> Piotr Junosz, Eduard Fekete, Alexandru Savin, Mara-Ioana Statie.
+  </div>
+
+  <h2 id="sub-mal-data">Data Engineering: K-Means Clustering & MICE Imputation</h2>
+  <p>The primary challenge for the ML subteam was the scarcity of a single dataset mapping our exact environmental parameters (temperature, humidity, light, CO₂, and noise) to human comfort ratings. The team resolved this by merging the <strong>KETI</strong> (comfort, temperature, humidity) and <strong>HomeCoach</strong> (noise, light, CO₂) datasets. To handle missing columns resulting from the merge without introducing flat averages, they implemented a hybrid preprocessing pipeline:</p>
+  
+  <div class="carousel-container" style="margin: 20px 0;">
+    <div class="callout callout-ml">
+      <strong>Step 1: K-Means Environment Clustering</strong>
+      <p>Before running imputation, the merged data was clustered using K-Means (k=5) to group records into distinct "environment types" (e.g., quiet study rooms, high sun exposure spaces, empty classrooms). This ensures that imputation models evaluate records in context rather than globally.</p>
+    </div>
+    <div class="callout callout-ml">
+      <strong>Step 2: MICE Imputation via ExtraTrees</strong>
+      <p>Within each cluster, Multivariate Imputation by Chained Equations (MICE) was executed using an ExtraTrees Estimator. This models non-linear interactions between variables. Imputing within clusters preserves natural variations, preventing the "regression to the mean" that occurs with global imputation.</p>
+    </div>
+  </div>
+
+  <p>To avoid model overfitting caused by overlapping time-series windows in the training set, the subteam transitioned to a **dynamic session model**. Window boundaries were set based on exactly when a user submitted their comfort rating, ensuring that training inputs corresponded to distinct physical intervals.</p>
+
+  <h2 id="sub-mal-models">Model Evaluation: Instant vs. Session-Based Classifiers</h2>
+  <p>The subteam evaluated two distinct predictive paradigms: <strong>Instant Models</strong> (predicting rating from point-in-time sensor readings) and <strong>Session-Based Models</strong> (predicting rating from historical time-series windows). Discrete classification was preferred over regression because 1–5 ratings represent subjective comfort categories, making discrete boundaries more interpretable for user recommendations than decimal outputs.</p>
+
+  <h3>Instant Models Evaluation</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Model Architecture</th>
+        <th>Type</th>
+        <th>Hold-Out Metric</th>
+        <th>Result</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Linear Regression</td>
+        <td>Regressor</td>
+        <td>Mean Absolute Error (MAE)</td>
+        <td>0.749</td>
+      </tr>
+      <tr>
+        <td>Random Forest Regressor</td>
+        <td>Regressor</td>
+        <td>Mean Absolute Error (MAE)</td>
+        <td>0.737</td>
+      </tr>
+      <tr>
+        <td>Random Forest Classifier</td>
+        <td>Classifier</td>
+        <td>Accuracy (%)</td>
+        <td>37.2%</td>
+      </tr>
+      <tr>
+        <td>Gradient Boosting Classifier</td>
+        <td>Classifier</td>
+        <td>Accuracy (%)</td>
+        <td>40.7%</td>
+      </tr>
+      <tr>
+        <td>Multi-Layer Perceptron (MLP)</td>
+        <td>Classifier</td>
+        <td>Accuracy (%)</td>
+        <td>46.1%</td>
+      </tr>
+      <tr>
+        <td><strong>Two-Stage Pipeline (Hybrid)</strong></td>
+        <td>Hybrid (RF + MLP)</td>
+        <td>Accuracy (%)</td>
+        <td><strong>48.5%</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Session-Based Models Evaluation</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Model Architecture</th>
+        <th>Train Accuracy</th>
+        <th>Test Accuracy</th>
+        <th>Test Weighted F1</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Logistic Regression</td>
+        <td>63.6%</td>
+        <td>62.5%</td>
+        <td>0.563</td>
+      </tr>
+      <tr>
+        <td>K-Nearest Neighbors (KNN)</td>
+        <td>100.0%</td>
+        <td>67.2%</td>
+        <td>0.656</td>
+      </tr>
+      <tr>
+        <td>Random Forest</td>
+        <td>93.2%</td>
+        <td>69.0%</td>
+        <td>0.664</td>
+      </tr>
+      <tr>
+        <td><strong>Multi-Layer Perceptron (MLP)</strong></td>
+        <td>69.9%</td>
+        <td><strong>68.3%</strong></td>
+        <td><strong>0.663</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="sub-mal-paradox">The Comfort Subjectivity Paradox & Selected MLP Architecture</h2>
+  <div class="callout callout-warning">
+    <strong>The Subjectivity Paradox:</strong>
+    Instant model accuracy peaked at around 48.5%, while session-based model accuracy peaked at 68.3%. The fact that models could not exceed this threshold represents the "Subjectivity Paradox" in human comfort modeling. Physical parameters alone cannot perfectly predict a rating, because different individuals report varying comfort levels under identical conditions. A generalized comfort model is unfeasible; future iterations must rely on individualized user profiles or rule-based heuristics.
+  </div>
+  <p><strong>Selected Model for Deployment:</strong> While the session-based Random Forest had slightly higher test accuracy (69.0%), it was prone to overfitting (93.2% training accuracy). The <strong>Multi-Layer Perceptron (MLP)</strong> was selected for production because it offered similar test accuracy (68.3%) but provided a much smoother, continuous prediction distribution, making it more robust when processing real-time telemetry inputs from the API.</p>
+
+  <h2 id="sub-mal-serving">Pydantic Endpoint Validators & Serving API Testing</h2>
+  <p>The serving API in `MAL/backend/app/main.py` enforces input validation using Pydantic models. Telemetry schemas verify that sensor variables are within physical limits and apply validation logic to prevent invalid combinations:</p>
+
+  <pre><code># FastAPI Pydantic validator in MAL backend
+class PredictionPayload(BaseModel):
+    currentTemperature: float
+    minTemp: float
+    maxTemp: float
+    meanTemp: float
+    # ... other features
+    
+    @model_validator(mode='after')
+    def validate_temperature_ranges(self):
+        if self.maxTemp < self.minTemp:
+            raise ValueError("maxTemp must be greater than or equal to minTemp")
+        if not (self.minTemp <= self.currentTemperature <= self.maxTemp):
+            raise ValueError("currentTemperature must be bounded by minTemp and maxTemp")
+        return self</code></pre>
+
+  <p>Payloads violating these rules immediately return a <code>422 Unprocessable Entity</code> status. Unit tests in <code>test_main_endpoints.py</code> verify these input validation rules, and integration tests in <code>test_prediction_api.py</code> check that the model weights are loaded and return integer ratings between 1 and 5.</p>
+
+  <h2 id="sub-mal-mlops-flow">MLOps GitHub Actions Pipeline & Model Serialization Policy</h2>
+  <p>The MLOps pipeline automates the validation and packaging of the machine learning model:</p>
+  <ul>
+    <li>Runs tests using pytest and measures coverage with <code>pytest-cov</code>.</li>
+    <li>Verifies that the serialized model files (`rf_model.pkl`, `instant_rfc_model.pkl`) exist and load correctly.</li>
+    <li>Pushes the container image to the GitHub Container Registry (GHCR) upon merges to the main branch.</li>
+  </ul>
+  
+  <div class="callout callout-tip">
+    <strong>Model Serialization Policy:</strong>
+    The MLOps pipeline does not retrain the model weights during CI. Model training is computationally expensive and non-deterministic, which violates the principles of repeatable CI builds. Instead, the models are trained locally (<code>python scripts/train_model.py</code>) and committed to the repository (<code>rf_model.pkl</code>, <code>instantrfcmodel.pkl</code>). The CI pipeline validates that these artifacts load correctly and push the pre-compiled files in the Docker container image.
+  </div>
+
+  <!-- SECTION 6 -->
+  <h1 id="m-devops-ci-cd">6. DevOps CI/CD & Cloud Deployment</h1>
+  
+  <h2 id="sub-git-strategy">Trunk-Based Development & Branch Protection Gates</h2>
+  <p>DevOps is a key grade-contributing component (1/3 of total weight). The project enforced a robust branching model to keep the main branch in a continuously deployable state:</p>
+  <ul>
+    <li><strong>Branching Scheme:</strong> A trunk-based model was adopted with two protected integration branches:
+      <ul>
+        <li><code>main</code>: Production branch. Holds stable code deployed to the cloud.</li>
+        <li><code>dev</code>: Integration branch. Developers merge feature branches here to check system compatibility.</li>
+        <li>Short-lived feature/bugfix branches (e.g. <code>fix/iot-timers</code>) were branched from <code>dev</code> and merged back via Pull Requests (PRs).</li>
+      </ul>
+    </li>
+    <li><strong>Branch Protection Rules:</strong> The <code>main</code> and <code>dev</code> branches were configured with GitHub protection rules:
+      <ul>
+        <li>Forced merges via Pull Requests (no direct pushes allowed).</li>
+        <li>Forced execution of CI checks. Code could not be merged unless the respective subteam GitHub Action workflow passed successfully.</li>
+        <li>Review policies requiring at least 2 approvals (reduced from 4 to avoid developer bottlenecks).</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2 id="sub-ci-pipelines">CI Automation: GCC Unity/FFF (IoT), Pytest (API), Vitest (React)</h2>
+  <p>Automated integration checking is split into three independent workflows on GitHub Actions, using path filtering to run only when relevant files are modified:</p>
+  <ol>
+    <li><strong>IoT CI Pipeline (<code>iot-test-and-build.yaml</code>):</strong>
+      <ul>
+        <li><em>Change Detection:</em> Runs a git diff on the <code>IOT/</code> path to skip jobs if no firmware files changed.</li>
+        <li><em>Unity C Testing:</em> Compiles C code natively on the Ubuntu runner using GCC. Uses the **Unity** testing framework and **Fake Function Framework (FFF)** to mock hardware registers and Wi-Fi commands.</li>
+        <li><em>Code Coverage:</em> Measures test coverage using `lcov` and uploads the HTML report.</li>
+        <li><em>Firmware Build:</em> Installs the PlatformIO toolchain, stubs hardware credentials via a dummy <code>secrets.ini</code>, compiles the firmware, and uploads `firmware.hex` as a build artifact.</li>
+      </ul>
+    </li>
+    <li><strong>Core API CI Pipeline (<code>api-test.yaml</code>):</strong>
+      <ul>
+        <li>Spins up a PostgreSQL database service container in the background.</li>
+        <li>Runs pytest with `pytest-cov` to verify database integrations, user authentication, and endpoints.</li>
+        <li>Uploads backend code coverage reports.</li>
+      </ul>
+    </li>
+    <li><strong>Frontend CI Pipeline (<code>frontend.yaml</code>):</strong>
+      <ul>
+        <li>Runs ESLint to enforce styling rules.</li>
+        <li>Runs React component tests using **Vitest** and React Testing Library to verify contexts and localization.</li>
+        <li>Executes <code>npm run build</code> to check build compilation.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2 id="sub-cd-coolify">Docker Compose Orchestration & Coolify Webhook Delivery</h2>
+  <p>For cloud deployment, the team used <strong>Coolify</strong> running on a virtual private server (VPS). Coolify was configured with Webhook-based Continuous Delivery:
+  <br>When GitHub Actions builds and pushes the latest images (frontend, api, mal-api) to the GitHub Container Registry (GHCR), it triggers a Coolify webhook. Coolify automatically pulls the new pre-built images from GHCR and restarts the containers, achieving automated deployment.
+  </p>
+  
+  <p>The container stack is defined using a multi-container Docker Compose file, establishing private networks to ensure database security:</p>
+
+  <pre><code># Docker Compose configuration overview
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    # No ports exposed to the host/public web
+    networks:
+      - sep4-net
+
+  api:
+    build:
+      context: ./API
+    environment:
+      - DB_HOST=postgres
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+    networks:
+      - sep4-net
+
+  mal-api:
+    build:
+      context: ./MAL
+    ports:
+      - "8000:8000"
+    networks:
+      - sep4-net
+
+  frontend:
+    build:
+      context: ./Frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+    networks:
+      - sep4-net
+
+networks:
+  sep4-net:
+    driver: bridge
+
+volumes:
+  postgres_data:</code></pre>
+
+  <!-- SECTION 7 -->
+  <h1 id="m-critical-defense">7. Critical Evaluation: "Attack on the Project" (Mock Oral Defense)</h1>
+  
+  <p>To prepare for the oral exam defense, this section simulates a series of critical "attacks" on our technical choices, architecture, and development processes. The questions target potential vulnerabilities, mistakes, and inefficiencies, accompanied by candid, non-defensive answers detailing what metrics we could have optimized and how we could have designed better solutions in hindsight.</p>
+
+  <h2 id="sub-attack-iot">Embedded & IoT Decisions</h2>
+  
+  <div class="callout callout-warning">
+    <strong>Question 1:</strong> Why did you implement HTTP over TCP on an 8-bit AVR microcontroller (ATmega2560) with only 8 KB of RAM? Isn't HTTP extremely heavy and inefficient for IoT? Why didn't you use MQTT or CoAP?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>development speed</strong> and <strong>integration simplicity</strong> over <strong>network bandwidth</strong> and <strong>memory efficiency</strong>. The overhead of HTTP headers required us to allocate large static buffers in <code>wifi_http.c</code>, pushing the limits of the ATmega2560's SRAM. Standard HTTP over TCP is heavy due to the multi-step handshake and verbose ASCII formatting. 
+    <br>If we wanted to optimize for network bandwidth and memory footprint, we should have used MQTT or CoAP over UDP. This would have cut the packet payload sizes by over 80% and eliminated the need to manually string-format HTTP frames in C. 
+    <br>We chose HTTP because it integrated directly with our FastAPI Core API, allowing us to avoid deploying and managing an MQTT broker (like Mosquitto) or a custom gateway service, which speeded up early integration. In a production environment, sticking to HTTP on this hardware is a poor engineering decision.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 2:</strong> You kept the sound sensor driver code in the repository, but you disabled the actual telemetry transmission because the microphone sensor was "malfunctioning or inaccurate". Why leave dead sensor code in production firmware?
+    <br><br>
+    <strong>Answer:</strong> Leaving dead code in a firmware image is a poor practice. The microphone sensor we had only reacted to high-amplitude instant noises (like claps) rather than continuous room decibel levels. We left the stub code in place because we hoped to substitute the sensor with a better analog model before final integration. 
+    <br>In retrospect, we should have used a git feature branch to isolate the microphone driver and completely purged the dead functions from the <code>main</code> branch to optimize the <strong>compiled binary size</strong> (firmware footprint) and maintain repository cleanliness.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 3:</strong> Look at <code>IOT/lib/drivers/timer.c</code>. You chose to write a custom software timer wrapper around an 8-bit hardware timer overflow interrupt. Why write custom cooperative timer logic instead of using FreeRTOS which is standard for task scheduling in embedded systems?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>low RAM overhead</strong> and <strong>simple setup</strong> over <strong>preemptive scheduling</strong>. FreeRTOS requires about 1-2 KB of RAM for kernel bookkeeping and task stacks, which is a massive allocation on our 8 KB SRAM limit. Our custom driver in <code>timer.c</code> works by incrementing simple counters inside an interrupt service routine (ISR) and polling flags in the main superloop (cooperative multitasking). 
+    <br>However, this represents a severe trade-off: our multitasking is cooperative, meaning if <code>wifi_http.c</code> blocks waiting for a server response, all other timers (like DHT11 polling) freeze. Using FreeRTOS would have resolved this via preemptive scheduling, but would have significantly increased memory footprint and setup complexity.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 4:</strong> In your testing suite, you use the Unity framework and FFF (Fake Function Framework) in <code>IOT/test/</code> to stub hardware registers and run unit tests natively on your CI runner. How do you know the firmware actually works on the physical ATmega2560 hardware if you only mock everything in CI?
+    <br><br>
+    <strong>Answer:</strong> We cannot guarantee hardware-level correctness solely from our CI host unit tests. Host-based compilation stubs out all register manipulations (e.g. mocking <code>USART_Transmit</code> or ESP8266 serial reads). We prioritized <strong>fast regression checks</strong> and <strong>pipeline automation</strong> in CI. 
+    <br>In a mature MLOps/DevOps project, we should have implemented Hardware-in-the-Loop (HIL) testing, where tests run directly on a physical ATmega2560 board connected to a test runner. We had to rely on manual physical testing ("flashing and pushing buttons") to verify physical timing issues and hardware noise, which w  <h2 id="sub-attack-ml">ML Preprocessing & Modeling</h2>
+  
+  <div class="callout callout-warning">
+    <strong>Question 5:</strong> You merged two completely different public datasets (KETI and HomeCoach) and used a K-Means clustering + MICE imputation model to synthetically generate light and noise levels for the KETI records. Isn't this just feeding your model "fake" data? How can you trust comfort predictions trained on statistically generated relationships?
+    <br><br>
+    <strong>Answer:</strong> This is a valid criticism. Synthetic data generation via imputation assumes that relationships found in one environment (HomeCoach) hold true for another (KETI), which is a major assumption that may not represent real student classrooms. 
+    <br>We did this because we were bottlenecked by hardware availability and could not collect enough labeled sensor data ourselves. If we wanted to optimize for <strong>data authenticity</strong>, we should have focused on collecting a small but high-quality dataset directly from our own sensor node from day one, rather than trying to build a massive merged dataset. 
+    <br>While clustering before running MICE mitigated global average flattening and preserved variance, the resulting comfort labels are still statistical approximations. Relying on this model in a real classroom would likely lead to poor generalization.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 6:</strong> Why did you select a Multi-Layer Perceptron (MLP) neural network when your Random Forest Classifier achieved a higher test accuracy (69.0% vs. 68.3%)? Why choose a black-box model over a simpler, more interpretable one that performed better?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>model generalization</strong> and <strong>prediction stability</strong> over raw test accuracy. The Random Forest showed extreme overfitting during training (93.2% training accuracy vs. 69.0% test accuracy), which suggested it was memorizing specific sensor noise. The MLP, on the other hand, showed a balanced performance (69.9% training accuracy vs. 68.3% test accuracy). 
+    <br>Furthermore, the MLP classifier produces a smoother probability distribution, meaning its outputs are less jumpy when receiving real-time telemetry updates. 
+    <br>However, in retrospect, using a complex MLP neural network for a simple 5-feature comfort prediction was probably over-engineering. A simpler, rule-based approach using established environmental comfort standards (like ASHRAE Standard 55 or Fanger's Predicted Mean Vote) would have been more explainable and robust.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 7:</strong> Why did you choose classification (predicting discrete comfort ratings 1–5) instead of regression? If you used regression, wouldn't the model be able to provide finer-grained recommendations, such as a comfort score of 3.7?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>interpretability of user actions</strong> over <strong>fine-grained score resolution</strong>. Comfort is fundamentally a subjective category. In our use cases, discrete ratings (1–5) correspond directly to specific system actions (e.g. ratings 1–3 trigger the buzzer alarm). 
+    <br>If we had used a regression output like 3.7, we would still have had to implement hard threshold gates to trigger alerts. Classification directly models the boundaries between comfort levels. However, in hindsight, regression with a localized threshold tuning feature might have generalized better to different physical rooms.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 8:</strong> In <code>MAL/ml_pipeline/model.py</code>, how do you handle feature scaling during training without introducing <strong>data leakage</strong>? Specifically, do you fit the <code>StandardScaler</code> on the entire dataset or do you split the dataset first?
+    <br><br>
+    <strong>Answer:</strong> To prevent data leakage, we split the dataset into train, validation, and test subsets (using <code>train_validation_test_split</code> in <code>model.py</code>) <em>before</em> fitting the <code>StandardScaler</code>. Fitting a scaler on the entire dataset before splitting is a common data leakage mistake, as the scaler would "know" the mean and standard deviation of the test set, leading to overly optimistic test performance metrics. 
+    <br>However, if we look at our data processing flow, we did experience minor leakage early in the project by running our K-Means clustering algorithm on the merged dataset globally before separating validation/test rows. This meant the test set records influenced cluster centroids, which is a structural flaw we should have avoided by clustering only on the training set and projecting the validation/test rows.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 9:</strong> Look at your model building logic in <code>MAL/ml_pipeline/model.py</code>. In <code>build_model()</code>, you instantiate <code>MLPClassifier(random_state=42)</code> with default hyperparameters. Why did you not perform an automated hyperparameter sweep (like GridSearchCV or Optuna) to optimize layer sizes, solvers (<code>adam</code> vs <code>lbfgs</code>), and learning rates?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>development velocity</strong> and <strong>immediate deployment</strong> over <strong>perfect hyperparameter optimization</strong>. 
+    <br>Instantiating the MLP with default Scikit-Learn parameters meant we likely left predictive performance on the table. Running a hyperparameter sweep (e.g. testing network architectures like <code>(100, 50)</code> or learning rates) would have allowed us to find the mathematical optimal structure. 
+    <br>We justified this shortcut because we knew the "Subjectivity Paradox" cap (caused by the subjective variance of human comfort comfort ratings under identical conditions) meant hyperparameter tuning would yield diminishing returns on our sparse dataset.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 10:</strong> Look at <code>MAL/tests/test_model_unit.py</code>. Your test <code>test_train_validation_test_split_produces_three_non_overlapping_sets</code> (Line 291-328) verifies that indices don't overlap. But how do you verify that your imputation pipeline does not cause leakage across these splits?
+    <br><br>
+    <strong>Answer:</strong> This is a major validation gap in our test suite. In <code>test_model_unit.py</code>, we only assert that the resulting arrays are disjoint in index space. 
+    <br>In our data pipeline, we performed MICE imputation on the globally merged dataset <em>before</em> splitting. Because MICE works iteratively by regression, values in the test set influenced the imputation of missing values in the training set. This is a clear case of target leakage that inflated our offline test metrics. 
+    <br>To optimize for <strong>scientific validity</strong>, we should have split the dataset first, fitting the MICE imputer only on the training set and using it to impute the validation and test sets.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 11:</strong> In your FastAPI endpoint in <code>MAL/backend/app/main.py</code>, your Pydantic input schemas (like <code>PredictionPayload</code>) check basic sensor ranges but don't check for outliers or physical plausibility (e.g. an IoT sensor error reporting a temperature of 85°C). What happens to your scaled MLP classifier model when it receives out-of-distribution outliers?
+    <br><br>
+    <strong>Answer:</strong> This is a critical security and validation weakness. Pydantic validates input schemas but doesn't bound features to physically realistic values. If a DHT11 sensor short-circuits and reports 85°C, the payload is accepted. 
+    <br>When passed to <code>StandardScaler</code>, this outlier results in an extreme z-score, which will push the scaled value way outside the training distribution. Since neural networks like our MLP lack extrapolation constraints, the model will output unpredictable suitability ratings. 
+    <br>To optimize for <strong>system safety</strong>, we should have added strict physical bounding constraints in our Pydantic validators (e.g., rejecting temperatures outside <code>[10, 40]</code>°C and CO₂ outside <code>[300, 5000]</code> ppm) to isolate out-of-distribution telemetry.
+  </div>
+
+  <h2 id="sub-attack-devops">DevOps, MLOps, & CI/CD</h2>
+
+  <div class="callout callout-warning">
+    <strong>Question 12:</strong> In your MLOps pipeline (<code>mlops.yaml</code>), you verify that the pre-trained <code>rf_model.pkl</code> is committed to the Git repository, and your Docker container builds package this committed file. Isn't committing large binary models to Git a major anti-pattern?
+    <br><br>
+    <strong>Answer:</strong> Yes, this is a clear DevOps anti-pattern. Committing large binary blobs (<code>.pkl</code> files) to Git bloats the repository size, slows down clone and push times, and makes tracking model version history impossible since Git is designed for text-based differences. 
+    <br>We chose this simple approach to prioritize <strong>immediate setup speed</strong> and <strong>runtime self-containment</strong> over repository hygiene. 
+    <br>To optimize for repository hygiene, we should have used Git LFS (Large File Storage) or, even better, configured our Docker build process to pull the latest model weights dynamically from an S3 bucket or a registry like MLflow during compilation.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 13:</strong> Your PostgreSQL database is defined statically in <code>initdb/01_schema.sql</code> and run inside Docker. If you need to make schema updates in production, you have to destroy the Docker volume (<code>docker compose down -v</code>), losing all telemetry. Why did you not implement database migration tooling?
+    <br><br>
+    <strong>Answer:</strong> This is a major structural mistake in our database operations. In a professional DevOps pipeline, schema evolution must be managed incrementally using migration tools. 
+    <br>Because we lacked a migration framework (such as Alembic for Python/SQLAlchemy), schema updates during development required a full database rebuild, which is completely unacceptable for a production deployment as it causes catastrophic data loss. 
+    <br>Implementing Alembic would have allowed us to apply schema changes incrementally without destroying existing data. We prioritized API features over database migrations, but this represents a critical weakness in our system supportability.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 14:</strong> Look at <code>API/app/routers/session.py</code>. You write raw SQL strings like <code>INSERT INTO sessions ... RETURNING *</code> (Line 98-101) inside your FastAPI endpoints and manually parse rows using <code>Session.from_row</code>. Why didn't you use an ORM like SQLAlchemy or SQLModel?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>maximum query performance</strong> and <strong>low resource consumption</strong> over code maintainability. Raw SQL queries avoid the CPU translation overhead of ORMs, which is useful when hosting on a cheap, low-spec VPS. 
+    <br>However, this is a major tradeoff: our code lacks compile-time schema checking, and raw SQL queries are highly vulnerable to typos. In hindsight, using SQLModel would have given us Pydantic integration, auto-generated model tables, and eliminated the manual row-to-model translations, significantly boosting development speed and safety.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 15:</strong> In <code>API/app/routers/session.py</code>, your delete endpoint (Line 162-167) returns an HTTP <code>409 Conflict</code> if the session contains data points. Why restrict session deletions? If a user wants to wipe a session, shouldn't they be allowed to?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>data integrity and model retraining history</strong> over <strong>user delete permissions</strong>. Since the MAL models depend on historical study sessions and ratings to generalize comfort levels, allowing a user to delete session records would cause orphan database references or delete valuable training rows. 
+    <br>If we wanted to optimize for user control, we should have implemented logical soft-deletes (e.g. marking <code>is_deleted = TRUE</code> while keeping the records in the database for the ML retraining exports).
+  </div>
+
+  <h2 id="sub-attack-agile">Agile & Process Organization</h2>
+
+  <div class="callout callout-warning">
+    <strong>Question 16:</strong> If Scrum is built on the core pillars of transparency and inspection, why did your subteams manage tasks on three separate platforms (Jira, Trello, and Figma)? Didn't this fragmentation directly violate Agile principles?
+    <br><br>
+    <strong>Answer:</strong> Yes, this was a major project management failure, but it was a conscious trade-off. We prioritized <strong>subteam development velocity and developer autonomy</strong> over <strong>global project transparency</strong>. 
+    <br>The IoT team could move extremely fast in Trello's simple card model without Jira's heavyweight configuration, MAL worked directly within Figma, and Frontend integrated in Jira. Standardizing on a single tool would have introduced training overhead and slowed down early prototyping. 
+    <br>However, this trade-off came at a high cost: it created information silos, leading to paranoia and integration issues. In hindsight, the Product Owner and Scrum Masters should have enforced a single, shared Jira project with distinct boards for each subteam to maintain a single source of truth.
+  </div>
+
+  <div class="callout callout-warning">
+    <strong>Question 17:</strong> During the project, you transitioned from 2-week sprints to 1-week sprints. Why? Doesn't shortening the sprint increase meeting overhead and reduce time available for coding?
+    <br><br>
+    <strong>Answer:</strong> We prioritized <strong>fast feedback loops and integration frequency</strong> over <strong>uninterrupted coding blocks</strong>. 
+    <br>Initially, with 2-week sprints, subteams worked in isolation, leading to massive integration shocks at the end of the sprint. Transitioning to 1-week sprints forced us to break tasks down into daily-testable increments and run daily morning standups. While it did increase meeting overhead, it successfully caught API integration blockers before they could derail our milestones.
+  </div>
+
+</body>
+</html>

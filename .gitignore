@@ -50,3 +50,8 @@ build/
 /Documentation/**/*.html
 /*.zip
 /build_staging/
+
+# Local cache and coverage directories/files
+.cache/
+.coverage
+*/.coverage
